@@ -34,7 +34,7 @@ The chatbot answers customer questions about HFI's freight, warehousing, tradesh
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/hfi-ai-chatbot.git
+git clone https://github.com/ibrar-yousafzai/hfi-ai-chatbot.git
 cd hfi-ai-chatbot
 ```
 
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 ### 4. Add your Mistral API key
 Open `app/chatbot.py` and replace:
 ```python
-MISTRAL_API_KEY = "YOUR_MISTRAL_API_KEY_HERE"
+MISTRAL_API_KEY = "YOUR_API_KEY_HERE"
 ```
 Get your key from: https://console.mistral.ai
 
@@ -85,6 +85,7 @@ python chatbot.py
 ## 👨‍💻 Developer
 
 **Intern:** Ibrar Yousafzai 
+**Linkedin** www.linkedin.com/in/ibrar-yousafzai
 **Company:** MFSYS Tech, Islamabad  
 **Date:** June 2026
 
