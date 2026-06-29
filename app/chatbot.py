@@ -10,7 +10,7 @@ import time
 app = Flask(__name__)
 CORS(app)
 
-MISTRAL_API_KEY = "aznnD6xFHqjXpwKpMg5lJlOFe05J9kck"
+MISTRAL_API_KEY = "YOUR_API_KEY_HERE"
 
 pages = [
     {"page": "About Us", "url": "https://hfi.mfsys.ca/AboutUs", "content": """
